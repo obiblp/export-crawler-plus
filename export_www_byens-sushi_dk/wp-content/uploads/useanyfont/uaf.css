@@ -1,0 +1,13 @@
+				@font-face {
+					font-family: 'itc';
+					src: url('/wp-content/uploads/useanyfont/8506itc.woff2') format('woff2'),
+						url('/wp-content/uploads/useanyfont/8506itc.woff') format('woff');
+					  font-display: auto;
+				}
+
+				.itc{font-family: 'itc' !important;}
+
+						h1, h2, h3, h4, h5, h6, #contentfont{
+					font-family: 'itc' !important;
+				}
+		

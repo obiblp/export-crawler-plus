@@ -1,0 +1,16 @@
+{
+  "name": "export-crawler-plus",
+  "version": "1.0.0",
+  "description": "Export any Framer (or JS-rendered) site to self-hostable static HTML",
+  "main": "crawler.js",
+  "scripts": {
+    "start": "node crawler.js"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "cheerio": "^1.0.0",
+    "node-fetch": "^2.7.0",
+    "p-limit": "^3.1.0",
+    "playwright": "^1.45.0"
+  }
+}
