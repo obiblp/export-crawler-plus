@@ -1,0 +1,20 @@
+# OS files
+.DS_Store
+
+# Zips / Archives
+*.zip
+*.rar
+*.tar.gz
+
+# PDFs
+*.pdf
+
+# Node modules
+node_modules/
+
+# IDE files
+.vscode/
+.idea/
+
+# Generated crawls (keep only if you want to exclude specific ones)
+# export_www_byens-sushi_dk/
